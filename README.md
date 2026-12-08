@@ -1,2 +1,9 @@
-# horizon-desk
-Horizon Moto Desk CRM - Original static SPA from https://solar-frost-wood-pearl.grok.me/ (8 Dec 2026). Ready for Vercel / Cloudflare Pages / Netlify hosting.
+Horizon Desk
+
+Full static SPA assets for the Horizon Moto Desk CRM (Phnom Penh motorcycle rental book).
+
+Live original: https://solar-frost-wood-pearl.grok.me/
+
+Deploy to Vercel, Cloudflare Pages, or Netlify. Includes vercel.json and _redirects for SPA routing.
+
+As of 8 December 2026.
